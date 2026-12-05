@@ -1,0 +1,14 @@
+{
+  "_comment": "Illustration only, not applied in this repo. An organisation admin deploys managed settings so developers cannot override them. Check key names against the Claude Code settings docs before use.",
+  "permissions": {
+    "deny": [
+      "Bash(terraform apply:*)",
+      "Bash(terraform destroy:*)",
+      "Bash(git push --force:*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(**/*.pem)"
+    ],
+    "disableBypassPermissionsMode": "disable"
+  }
+}

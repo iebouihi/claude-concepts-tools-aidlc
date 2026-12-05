@@ -1,0 +1,37 @@
+name: "1 · Plan — new idea (PO)"
+description: Propose a feature idea. The PO assistant drafts intent.md and challenges it.
+title: "[Plan] "
+labels: ["stage:plan", "role:po", "status:drafting"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write the idea in your own words. Claude's `po-assistant` will reply with a draft `intent.md`
+        and a **Challenges** checklist. You keep the final word.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Whose problem is it, and what happens today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What should Atelier do about it?
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: How we will know it worked
+      description: One measurable signal if you have one.
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and out of scope
+  - type: textarea
+    id: links
+    attributes:
+      label: Links (research, croquis, examples)

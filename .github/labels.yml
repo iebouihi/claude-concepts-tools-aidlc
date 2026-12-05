@@ -1,0 +1,20 @@
+# Source of truth for repository labels. Already created on GitHub for Phase 0.
+# A Phase 2 workflow will sync this file to the repo.
+- { name: "stage:plan",           color: "1d76db", description: "SDLC stage 1 - intent (PO)" }
+- { name: "stage:design",         color: "5319e7", description: "SDLC stage 2 - spec and design (Designer)" }
+- { name: "stage:build",          color: "0e8a16", description: "SDLC stage 3 - plan and code (Senior Dev)" }
+- { name: "stage:test",           color: "fbca04", description: "SDLC stage 4 - tests and evals (QA)" }
+- { name: "stage:release",        color: "d93f0b", description: "SDLC stage 5 - review and deploy to dev" }
+- { name: "stage:maintain",       color: "c5def5", description: "SDLC stage 6 - drift, scans, incidents" }
+- { name: "status:drafting",      color: "ededed", description: "Claude persona is drafting" }
+- { name: "status:in-discussion", color: "bfd4f2", description: "Human answering challenges" }
+- { name: "approved",             color: "0e8a16", description: "Human approved; challenge gate checks all challenges are ticked" }
+- { name: "status:in-pr",         color: "c2e0c6", description: "Artifact PR is open" }
+- { name: "role:po",              color: "1d76db", description: "Product Owner" }
+- { name: "role:designer",        color: "5319e7", description: "UI/UX Designer" }
+- { name: "role:dev",             color: "0e8a16", description: "Senior Developer" }
+- { name: "role:qa",              color: "fbca04", description: "QA" }
+- { name: "phase:0-governance",   color: "000000", description: "Phase 0 - governance basics" }
+- { name: "phase:1-foundation",   color: "333333", description: "Phase 1 - technical foundation" }
+- { name: "phase:2-agents",       color: "666666", description: "Phase 2 - agent configuration" }
+- { name: "type:decision",        color: "b60205", description: "Needs or records an ADR" }

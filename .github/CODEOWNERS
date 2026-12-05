@@ -1,0 +1,18 @@
+# Team mode only (ADR-0010). In demo mode these rules stay commented out because
+# GitHub does not let a PR author approve their own PR.
+#
+# To switch to team mode: create the four teams, uncomment the lines below,
+# and turn on "Require review from Code Owners" for main.
+
+# *                                   @iebouihi
+# /docs/features/**/intent.md         @iebouihi/po
+# /docs/features/**/spec.md           @iebouihi/po @iebouihi/designers
+# /docs/features/**/design.md         @iebouihi/designers
+# /docs/features/**/plan.md           @iebouihi/senior-devs
+# /docs/features/**/test-plan.md      @iebouihi/qa
+# /docs/decisions/                    @iebouihi/senior-devs @iebouihi/po
+# /apps/                              @iebouihi/senior-devs
+# /infra/                             @iebouihi/senior-devs
+# /evals/                             @iebouihi/qa
+# /.claude/                           @iebouihi/senior-devs
+# /.github/                           @iebouihi/senior-devs

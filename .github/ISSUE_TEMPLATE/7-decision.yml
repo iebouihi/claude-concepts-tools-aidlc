@@ -1,0 +1,23 @@
+name: "Decision"
+description: Propose or change a technical or process decision. Results in an ADR.
+title: "[Decision] "
+labels: ["type:decision", "status:drafting"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What forces this decision? Link sources.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options you see
+    validations:
+      required: true
+  - type: input
+    id: supersedes
+    attributes:
+      label: ADR this would supersede (if any)
+      placeholder: ADR-0006

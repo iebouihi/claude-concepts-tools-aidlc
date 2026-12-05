@@ -1,0 +1,30 @@
+name: "3 · Build — implementation plan (Senior Dev)"
+description: Turn an accepted spec into plan.md, then code PRs.
+title: "[Build] F-NNN "
+labels: ["stage:build", "role:dev", "status:drafting"]
+body:
+  - type: input
+    id: spec
+    attributes:
+      label: Accepted spec
+      placeholder: docs/features/F-001-example/spec.md
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Proposed approach
+      description: Modules touched, data model changes, API changes, infra changes.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Known risks and ADRs involved
+  - type: dropdown
+    id: parallel
+    attributes:
+      label: Can backend and frontend run in parallel?
+      options:
+        - "Yes — contract first, then parallel subagents"
+        - "No — sequential"

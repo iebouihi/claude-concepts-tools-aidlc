@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How the SDLC loop works
+    url: https://github.com/iebouihi/claude-concepts-tools-aidlc/blob/main/docs/sdlc/README.md
+    about: Read this before opening a stage issue.

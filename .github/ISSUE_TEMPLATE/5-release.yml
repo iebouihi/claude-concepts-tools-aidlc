@@ -1,0 +1,26 @@
+name: "5 · Release — deploy to dev (Senior Dev + QA)"
+description: Release a set of merged changes to the dev environment.
+title: "[Release] "
+labels: ["stage:release", "role:dev", "role:qa"]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: What is released
+      description: Features and PRs included.
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback plan
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Release checks
+      options:
+        - label: CI green on main
+        - label: terraform plan reviewed (if infra changed)
+        - label: QA sign-off on the test plan

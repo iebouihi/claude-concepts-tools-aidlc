@@ -1,0 +1,23 @@
+name: "4 · Test — test plan and evals (QA)"
+description: Define how each requirement is verified, including evals for AI output.
+title: "[Test] F-NNN "
+labels: ["stage:test", "role:qa", "status:drafting"]
+body:
+  - type: input
+    id: spec
+    attributes:
+      label: Spec under test
+      placeholder: docs/features/F-001-example/spec.md
+    validations:
+      required: true
+  - type: textarea
+    id: focus
+    attributes:
+      label: Risk areas to focus on
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Test data needs
+      description: Synthetic only. No real client data.
