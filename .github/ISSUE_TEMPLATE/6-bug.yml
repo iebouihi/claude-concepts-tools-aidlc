@@ -1,0 +1,26 @@
+name: "Bug"
+description: Something does not behave as specified.
+title: "[Bug] "
+labels: ["bug", "stage:maintain"]
+body:
+  - type: input
+    id: req
+    attributes:
+      label: Requirement ID (if known)
+      placeholder: REQ-F001-03
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (logs, screenshots — no personal data)

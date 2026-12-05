@@ -1,0 +1,29 @@
+name: "2 · Design — spec and UX (Designer)"
+description: Turn an accepted intent into a spec with requirement IDs and a UX design.
+title: "[Design] F-NNN "
+labels: ["stage:design", "role:designer", "status:drafting"]
+body:
+  - type: input
+    id: intent
+    attributes:
+      label: Accepted intent
+      description: Path or link to the merged intent.md
+      placeholder: docs/features/F-001-example/intent.md
+    validations:
+      required: true
+  - type: textarea
+    id: flows
+    attributes:
+      label: User flows to design
+      description: Main path first, then alternatives.
+    validations:
+      required: true
+  - type: textarea
+    id: ux
+    attributes:
+      label: UX notes
+      description: Screens, states (empty, loading, error), fr/en copy, accessibility.
+  - type: textarea
+    id: open
+    attributes:
+      label: Open questions for the PO
